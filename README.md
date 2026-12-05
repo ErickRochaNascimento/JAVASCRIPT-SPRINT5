@@ -1,35 +1,49 @@
 # Ford Enter | Desafio 05: Projeto Portal Ford com JavaScript Interativo
 
-## 🖥️ Visão Geral do Projeto
+Portal completo da Ford com navegação dinâmica, interatividade e comparação de veículos, simulando uma vitrine digital automotiva.
 
-Este projeto foi desenvolvido como parte do **"Ford <Enter>"** (curso de Programação Front-end da **Ford** em parceria com o **SENAI CIMATEC**).  
-O site apresenta um **portal completo da Ford**, com foco em navegação dinâmica, interatividade e comparação de veículos — simulando um ambiente real de vitrine digital automotiva.
+> **Contexto:** Ford <Enter> — curso de Programação Front-end da Ford em parceria com o SENAI CIMATEC
+> **Demo / site:** https://erickrochanascimento.github.io/JAVASCRIPT-SPRINT5/
 
-O projeto é composto por **três páginas principais**, integradas entre si e complementadas por scripts que adicionam funcionalidades dinâmicas, como **carrossel automático de imagens**, **comparador de veículos** e **formulário validado por JavaScript**.
+## Sobre
 
-## 📑 Funcionalidades Implementadas
+Este projeto foi desenvolvido como parte do Ford <Enter> (curso de Programação Front-end da Ford em parceria com o SENAI CIMATEC).
+
+O site apresenta um portal completo da Ford, com foco em navegação dinâmica, interatividade e comparação de veículos — simulando um ambiente real de vitrine digital automotiva.
+
+O projeto é composto por três páginas principais, integradas entre si e complementadas por scripts que adicionam funcionalidades dinâmicas, como carrossel automático de imagens, comparador de veículos e formulário validado por JavaScript.
+
+## Funcionalidades
 
 | Funcionalidade | Descrição | Status | Arquivo(s) |
 | :--- | :--- | :--- | :--- |
-| **Página Inicial (Home)** | Exibe o carrossel de imagens com botões de navegação e títulos clicáveis. | ✅ Completa | `index.html`, `carousel.js` |
-| **Página Lançamento** | Mostra os modelos da Ford com vídeo promocional e opção de comparar dois veículos simultaneamente. | ✅ Completa | `lancamento.html`, `compare.js` |
-| **Página de Contato** | Contém formulário com validação de campos e mensagem de confirmação após envio. | ✅ Completa | `contato.html`, `form.js` |
-| **Design Responsivo** | Layout ajustável a diferentes resoluções de tela (desktop, tablet e mobile). | ✅ Completo | `style.css`, `form.css`, `lancamento.css` |
-| **Interatividade com JavaScript** | Carrossel automático, botões de navegação e comparação dinâmica de veículos. | ✅ Completo | `carousel.js`, `compare.js`, `form.js` |
-| **Rodapé Social** | Ícones e links para redes sociais (Facebook, YouTube, Instagram). | ✅ Completo | Todos |
+| Página Inicial (Home) | Exibe o carrossel de imagens com botões de navegação e títulos clicáveis. | Completa | `index.html`, `carousel.js` |
+| Página Lançamento | Mostra os modelos da Ford com vídeo promocional e opção de comparar dois veículos simultaneamente. | Completa | `lancamento.html`, `compare.js` |
+| Página de Contato | Contém formulário com validação de campos e mensagem de confirmação após envio. | Completa | `contato.html`, `form.js` |
+| Design Responsivo | Layout ajustável a diferentes resoluções de tela (desktop, tablet e mobile). | Completo | `style.css`, `form.css`, `lancamento.css` |
+| Interatividade com JavaScript | Carrossel automático, botões de navegação e comparação dinâmica de veículos. | Completo | `carousel.js`, `compare.js`, `form.js` |
+| Rodapé Social | Ícones e links para redes sociais (Facebook, YouTube, Instagram). | Completo | Todos |
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias
 
-- **HTML5:** Estruturação semântica das páginas.
-- **CSS3:** Estilização, layout e responsividade.
-- **JavaScript:** Funcionalidades dinâmicas e interativas.
-- **Google Fonts e Material Icons:** Ícones e tipografia moderna.
-- **YouTube Embed:** Integração de vídeo promocional.
+- HTML5: estruturação semântica das páginas
+- CSS3: estilização, layout e responsividade
+- JavaScript: funcionalidades dinâmicas e interativas
+- Google Fonts e Material Icons: ícones e tipografia moderna
+- YouTube Embed: integração de vídeo promocional
 
-## 📂 Estrutura de Diretórios
+## Pré-requisitos
+
+- Nenhum — basta abrir no navegador
+
+## Como rodar / visualizar
+
+Acesse a demo online em https://erickrochanascimento.github.io/JAVASCRIPT-SPRINT5/ ou abra o arquivo `index.html` no navegador.
+
+## Estrutura
 
 ```
-📁 projeto-ford
+projeto-ford
 │
 ├── index.html              # Página inicial (carrossel interativo)
 ├── lancamento.html         # Página de modelos e comparação de veículos
@@ -60,29 +74,20 @@ O projeto é composto por **três páginas principais**, integradas entre si e c
     └── instagram-logo-50.png
 ```
 
-## 🚀 Como Visualizar o Projeto
-
-Você pode visualizar o projeto diretamente no GitHub Pages:
-
-👉 **[https://erickrochanascimento.github.io/JAVASCRIPT-SPRINT5/](https://erickrochanascimento.github.io/JAVASCRIPT-SPRINT5/)**  
-
-
-## 💡 Principais Aprendizados
+## Aprendizados / Contexto acadêmico
 
 Durante o desenvolvimento deste projeto foram aplicados e aprimorados conceitos fundamentais de Front-End:
 
-- Estruturação semântica com HTML5.  
-- Organização modular de CSS e JavaScript.  
-- Manipulação de DOM e eventos em JavaScript.  
-- Criação de classes e métodos para controle dinâmico de conteúdo.  
-- Uso de `setInterval`, `addEventListener` e métodos estáticos de classe.  
-- Comparação de objetos e atualização de conteúdo dinâmico via DOM.  
+- Estruturação semântica com HTML5.
+- Organização modular de CSS e JavaScript.
+- Manipulação de DOM e eventos em JavaScript.
+- Criação de classes e métodos para controle dinâmico de conteúdo.
+- Uso de `setInterval`, `addEventListener` e métodos estáticos de classe.
+- Comparação de objetos e atualização de conteúdo dinâmico via DOM.
 - Integração de mídia externa (vídeos, ícones e imagens).
 
+## Autor
 
-## 🧑‍💻 Autor
-
-**Erick Rocha Nascimento**  
-🔗 [LinkedIn](https://www.linkedin.com/in/erickrochanascimento) | [GitHub](https://github.com/ErickRochaNascimento)
-
-
+**Erick Rocha Luciano Nascimento** — Análise e Desenvolvimento de Sistemas (IFBA)
+- GitHub: https://github.com/ErickRochaNascimento
+- LinkedIn: https://www.linkedin.com/in/erickrochanascimento
